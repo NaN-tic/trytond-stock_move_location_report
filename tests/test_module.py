@@ -56,8 +56,7 @@ class StockMoveLocationReportTestCase(CompanyTestMixin, ModuleTestCase):
                             }])
                 Move.do([move])
 
-            session_id, _, _ = PrintStockMoveLocation.create()
-            print_stock_move_location = PrintStockMoveLocation(session_id)
+            print_stock_move_location = PrintStockMoveLocation()
             print_stock_move_location.start.warehouse = storage.warehouse
             print_stock_move_location.start.from_date = None
             print_stock_move_location.start.to_date = None
