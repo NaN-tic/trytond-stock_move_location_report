@@ -157,3 +157,7 @@ msgstr "Línea de compra"
 msgctxt "xgettext:x:"
 msgid "Production"
 msgstr "Producción"
+
+msgctxt "model:stock.move.location.start,string:"
+msgid "Stock Move Location Start"
+msgstr "Inicio de la impresión de movimientos por ubicación"
